@@ -1,0 +1,21 @@
+﻿SiteID,Region,Capacity_kW,PanelType,CommissionDate
+SO001,Telangana,1000,Bifacial,2023-07-22
+SO002,Telangana,100,Mono PERC,2023-01-31
+SO003,Telangana,50,Bifacial,2023-04-29
+SO004,Telangana,500,Bifacial,2024-03-28
+SO005,Maharashtra,1000,TOPCon,2025-06-09
+SO006,Maharashtra,250,TOPCon,2024-02-17
+SO007,Telangana,1000,TOPCon,2021-08-18
+SO008,Tamil Nadu,50,Bifacial,2023-06-14
+SO009,Maharashtra,250,TOPCon,2023-10-25
+SO010,Tamil Nadu,100,Mono PERC,2025-05-13
+SO011,Maharashtra,500,Mono PERC,2023-05-31
+SO012,Tamil Nadu,1000,Mono PERC,2023-02-20
+SO013,Telangana,500,TOPCon,2025-06-18
+SO014,Tamil Nadu,50,Bifacial,2025-12-29
+SO015,Maharashtra,100,Bifacial,2024-01-20
+SO016,Telangana,500,TOPCon,2022-02-06
+SO017,Maharashtra,1000,Bifacial,2025-08-18
+SO018,Maharashtra,1000,Mono PERC,2021-01-17
+SO019,Karnataka,1000,TOPCon,2023-08-27
+SO020,Tamil Nadu,100,Mono PERC,2021-08-02

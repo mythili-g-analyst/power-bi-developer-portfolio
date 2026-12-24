@@ -1,0 +1,7 @@
+01_EV_Operations: Stations (12 rows), Customers (180 rows), Sessions (1601 rows), Maintenance (150 rows)
+02_Smart_Manufacturing: Machines (15 rows), Products (30 rows), Production (1400 rows), Downtime (300 rows), Materials (40 rows)
+03_Supply_Chain: Suppliers (40 rows), PurchaseOrders (700 rows), Shipments (800 rows), InventorySnapshot (6 rows)
+04_Ecommerce_Risk: Customers (500 rows), Orders (1800 rows), Payments (1900 rows), Returns (300 rows)
+05_SaaS_Subscription: Accounts (300 rows), Plans (4 rows), Subscriptions (700 rows), Usage (2500 rows)
+06_Renewable_Energy: SolarSites (20 rows), Generation (2200 rows), Weather (1000 rows)
+07_Smart_Transport: Routes (30 rows), Vehicles (60 rows), Trips (2000 rows)

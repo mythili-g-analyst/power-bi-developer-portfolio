@@ -1,0 +1,27 @@
+{
+  "source": "training_simulator",
+  "sites": [
+    {
+      "site_id": "SO001",
+      "readings": [
+        {
+          "date": "2026-11-01",
+          "kwh": 412.6
+        },
+        {
+          "date": "2026-11-02",
+          "kwh": 398.2
+        }
+      ]
+    },
+    {
+      "site_id": "SO002",
+      "readings": [
+        {
+          "date": "2026-11-01",
+          "kwh": 501.1
+        }
+      ]
+    }
+  ]
+}

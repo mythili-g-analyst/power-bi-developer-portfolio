@@ -1,0 +1,5 @@
+﻿PlanID,PlanName,MonthlyPrice,IncludedSeats
+BASIC,Basic,499,1
+PRO,Pro,1499,5
+BUSINESS,Business,3999,20
+ENTERPRISE,Enterprise,9999,100

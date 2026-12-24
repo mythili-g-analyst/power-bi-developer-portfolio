@@ -1,0 +1,31 @@
+﻿RouteID,StartZone,EndZone,DistanceKM,ServiceType
+RT001,East,Central,58.4,Metro Feeder
+RT002,South,South,52.1,Express
+RT003,South,East,34.7,Express
+RT004,East,South,63.1,Metro Feeder
+RT005,West,North,28.1,Metro Feeder
+RT006,North,South,19.6,Metro Feeder
+RT007,Central,East,45.4,Express
+RT008,East,West,6.8,Express
+RT009,North,South,5.6,Metro Feeder
+RT010,South,Central,50.9,Express
+RT011,South,Central,55.5,Metro Feeder
+RT012,Central,North,39.9,Bus
+RT013,South,North,40.9,Metro Feeder
+RT014,East,Central,39.5,Express
+RT015,West,South,50.1,Express
+RT016,East,South,51.1,Metro Feeder
+RT017,North,North,43.6,Bus
+RT018,North,West,37.2,Bus
+RT019,North,North,27.6,Metro Feeder
+RT020,West,South,58.4,Metro Feeder
+RT021,West,North,14.5,Bus
+RT022,South,East,43.9,Bus
+RT023,Central,Central,41.8,Express
+RT024,South,Central,5.7,Express
+RT025,West,West,26.9,Bus
+RT026,Central,West,35.9,Bus
+RT027,Central,South,24.5,Express
+RT028,East,North,20.7,Metro Feeder
+RT029,West,South,55.7,Metro Feeder
+RT030,West,West,10.5,Metro Feeder

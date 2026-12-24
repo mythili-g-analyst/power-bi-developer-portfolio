@@ -1,0 +1,1 @@
+Investigate solar generation efficiency. Compare output by site/month, normalise by capacity, explore weather association and identify operating alerts. Correlation is not causation.

@@ -1,0 +1,1 @@
+Improve EV charging station utilisation and reliability. Analyse kWh, revenue, session duration, failures, connector type and maintenance downtime. Identify underperforming stations. Find the duplicate session, missing energy value, inconsistent status and invalid station key.

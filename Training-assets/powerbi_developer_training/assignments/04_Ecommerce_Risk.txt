@@ -1,0 +1,1 @@
+Support payment review and return reduction. Analyse payment outcomes, risk flags, returns and refunds. Create a review queue. A risk flag is not proof of fraud; discuss false positives.

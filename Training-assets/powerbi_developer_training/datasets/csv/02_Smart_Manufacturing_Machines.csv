@@ -1,0 +1,16 @@
+﻿MachineID,MachineType,Plant,CommissionYear,RatedUnitsPerHour
+MC001,Packaging,Plant C,2018,40
+MC002,Molding,Plant C,2017,50
+MC003,Assembly,Plant A,2017,40
+MC004,Molding,Plant C,2022,60
+MC005,Assembly,Plant B,2024,40
+MC006,Packaging,Plant C,2019,50
+MC007,Packaging,Plant C,2019,60
+MC008,Molding,Plant A,2026,50
+MC009,Molding,Plant C,2022,90
+MC010,Assembly,Plant C,2023,60
+MC011,Assembly,Plant B,2019,75
+MC012,Molding,Plant C,2020,90
+MC013,Packaging,Plant A,2025,60
+MC014,CNC,Plant C,2018,75
+MC015,Packaging,Plant A,2018,40

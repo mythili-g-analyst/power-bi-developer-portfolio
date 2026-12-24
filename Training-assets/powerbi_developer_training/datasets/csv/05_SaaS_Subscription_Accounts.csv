@@ -1,0 +1,301 @@
+﻿AccountID,Industry,CompanySize,Region,AcquisitionChannel
+AC0001,Technology,201-1000,North America,Partner
+AC0002,Finance,1000+,APAC,Organic
+AC0003,Retail,1-10,APAC,Referral
+AC0004,Technology,51-200,North America,Organic
+AC0005,Education,1000+,North America,Referral
+AC0006,Manufacturing,51-200,APAC,Partner
+AC0007,Technology,201-1000,North America,Partner
+AC0008,Retail,51-200,North America,Referral
+AC0009,Technology,1-10,North America,Partner
+AC0010,Finance,51-200,North America,Organic
+AC0011,Education,51-200,EMEA,Referral
+AC0012,Manufacturing,201-1000,APAC,Paid
+AC0013,Education,201-1000,APAC,Referral
+AC0014,Manufacturing,1000+,North America,Paid
+AC0015,Education,11-50,North America,Organic
+AC0016,Manufacturing,1-10,APAC,Referral
+AC0017,Finance,201-1000,APAC,Paid
+AC0018,Manufacturing,1-10,North America,Organic
+AC0019,Retail,201-1000,APAC,Organic
+AC0020,Technology,51-200,EMEA,Referral
+AC0021,Retail,1000+,APAC,Organic
+AC0022,Technology,1000+,North America,Organic
+AC0023,Finance,201-1000,EMEA,Organic
+AC0024,Healthcare,51-200,APAC,Partner
+AC0025,Retail,1-10,North America,Organic
+AC0026,Healthcare,1-10,APAC,Partner
+AC0027,Education,1000+,APAC,Paid
+AC0028,Manufacturing,51-200,EMEA,Partner
+AC0029,Technology,201-1000,North America,Partner
+AC0030,Finance,201-1000,APAC,Paid
+AC0031,Healthcare,11-50,North America,Paid
+AC0032,Technology,201-1000,EMEA,Partner
+AC0033,Manufacturing,51-200,North America,Organic
+AC0034,Finance,51-200,North America,Paid
+AC0035,Healthcare,1000+,APAC,Paid
+AC0036,Retail,51-200,EMEA,Referral
+AC0037,Education,201-1000,APAC,Paid
+AC0038,Education,1-10,EMEA,Organic
+AC0039,Manufacturing,201-1000,North America,Paid
+AC0040,Manufacturing,51-200,EMEA,Organic
+AC0041,Finance,51-200,North America,Referral
+AC0042,Healthcare,1-10,North America,Partner
+AC0043,Healthcare,1000+,APAC,Organic
+AC0044,Technology,1-10,North America,Paid
+AC0045,Education,1-10,EMEA,Paid
+AC0046,Finance,1-10,EMEA,Referral
+AC0047,Healthcare,11-50,EMEA,Paid
+AC0048,Healthcare,1000+,North America,Referral
+AC0049,Manufacturing,51-200,North America,Paid
+AC0050,Manufacturing,51-200,North America,Partner
+AC0051,Manufacturing,51-200,APAC,Referral
+AC0052,Manufacturing,1000+,EMEA,Organic
+AC0053,Finance,201-1000,EMEA,Partner
+AC0054,Education,1-10,EMEA,Partner
+AC0055,Education,11-50,North America,Referral
+AC0056,Retail,1000+,EMEA,Organic
+AC0057,Healthcare,1000+,APAC,Referral
+AC0058,Finance,201-1000,North America,Paid
+AC0059,Technology,1-10,North America,Paid
+AC0060,Manufacturing,51-200,APAC,Partner
+AC0061,Technology,1000+,North America,Paid
+AC0062,Healthcare,51-200,EMEA,Partner
+AC0063,Healthcare,201-1000,EMEA,Organic
+AC0064,Retail,51-200,North America,Paid
+AC0065,Healthcare,201-1000,APAC,Paid
+AC0066,Healthcare,201-1000,APAC,Organic
+AC0067,Retail,1-10,North America,Organic
+AC0068,Healthcare,1000+,APAC,Referral
+AC0069,Retail,51-200,North America,Organic
+AC0070,Healthcare,201-1000,North America,Referral
+AC0071,Technology,51-200,APAC,Paid
+AC0072,Finance,11-50,EMEA,Organic
+AC0073,Retail,1000+,EMEA,Organic
+AC0074,Education,1-10,EMEA,Referral
+AC0075,Education,1-10,APAC,Paid
+AC0076,Retail,1-10,EMEA,Partner
+AC0077,Retail,1000+,North America,Referral
+AC0078,Retail,11-50,North America,Partner
+AC0079,Healthcare,1-10,North America,Partner
+AC0080,Finance,1-10,EMEA,Organic
+AC0081,Education,51-200,North America,Referral
+AC0082,Healthcare,1000+,APAC,Organic
+AC0083,Technology,51-200,North America,Organic
+AC0084,Manufacturing,201-1000,APAC,Referral
+AC0085,Education,51-200,North America,Referral
+AC0086,Healthcare,1-10,EMEA,Partner
+AC0087,Manufacturing,1000+,North America,Partner
+AC0088,Education,51-200,EMEA,Paid
+AC0089,Retail,11-50,APAC,Partner
+AC0090,Manufacturing,1-10,North America,Referral
+AC0091,Retail,201-1000,EMEA,Paid
+AC0092,Technology,51-200,APAC,Referral
+AC0093,Education,1-10,EMEA,Organic
+AC0094,Finance,201-1000,APAC,Partner
+AC0095,Technology,201-1000,EMEA,Partner
+AC0096,Technology,11-50,North America,Partner
+AC0097,Healthcare,1000+,EMEA,Referral
+AC0098,Healthcare,1000+,EMEA,Partner
+AC0099,Technology,51-200,EMEA,Referral
+AC0100,Manufacturing,1-10,APAC,Organic
+AC0101,Technology,11-50,APAC,Organic
+AC0102,Education,1000+,EMEA,Organic
+AC0103,Education,11-50,EMEA,Paid
+AC0104,Finance,11-50,APAC,Paid
+AC0105,Finance,51-200,EMEA,Organic
+AC0106,Finance,51-200,EMEA,Referral
+AC0107,Retail,201-1000,APAC,Partner
+AC0108,Technology,11-50,APAC,Organic
+AC0109,Technology,51-200,EMEA,Partner
+AC0110,Education,201-1000,EMEA,Paid
+AC0111,Retail,1-10,EMEA,Paid
+AC0112,Technology,51-200,APAC,Organic
+AC0113,Education,1000+,EMEA,Organic
+AC0114,Healthcare,1-10,APAC,Paid
+AC0115,Finance,1-10,APAC,Paid
+AC0116,Finance,1000+,EMEA,Organic
+AC0117,Healthcare,201-1000,APAC,Organic
+AC0118,Healthcare,201-1000,EMEA,Paid
+AC0119,Education,11-50,EMEA,Partner
+AC0120,Finance,201-1000,APAC,Paid
+AC0121,Retail,11-50,APAC,Partner
+AC0122,Education,1000+,North America,Partner
+AC0123,Manufacturing,1000+,EMEA,Partner
+AC0124,Technology,1000+,EMEA,Paid
+AC0125,Retail,51-200,North America,Partner
+AC0126,Healthcare,11-50,North America,Paid
+AC0127,Technology,1000+,APAC,Organic
+AC0128,Healthcare,201-1000,North America,Partner
+AC0129,Healthcare,11-50,APAC,Organic
+AC0130,Technology,51-200,APAC,Paid
+AC0131,Technology,51-200,North America,Organic
+AC0132,Retail,1000+,EMEA,Organic
+AC0133,Education,201-1000,APAC,Paid
+AC0134,Education,11-50,North America,Referral
+AC0135,Education,1000+,APAC,Paid
+AC0136,Manufacturing,1-10,EMEA,Paid
+AC0137,Manufacturing,11-50,EMEA,Partner
+AC0138,Manufacturing,11-50,North America,Partner
+AC0139,Retail,51-200,North America,Organic
+AC0140,Education,1000+,APAC,Paid
+AC0141,Technology,11-50,North America,Referral
+AC0142,Healthcare,51-200,APAC,Organic
+AC0143,Technology,11-50,North America,Referral
+AC0144,Technology,1000+,APAC,Partner
+AC0145,Finance,11-50,APAC,Paid
+AC0146,Finance,1000+,APAC,Paid
+AC0147,Technology,11-50,EMEA,Partner
+AC0148,Technology,1-10,EMEA,Paid
+AC0149,Healthcare,1-10,APAC,Paid
+AC0150,Retail,51-200,APAC,Paid
+AC0151,Manufacturing,1-10,EMEA,Paid
+AC0152,Healthcare,1000+,APAC,Paid
+AC0153,Technology,201-1000,APAC,Partner
+AC0154,Technology,1000+,APAC,Partner
+AC0155,Manufacturing,51-200,EMEA,Paid
+AC0156,Education,51-200,APAC,Paid
+AC0157,Manufacturing,1-10,EMEA,Organic
+AC0158,Education,201-1000,APAC,Referral
+AC0159,Finance,51-200,APAC,Referral
+AC0160,Finance,1-10,APAC,Referral
+AC0161,Manufacturing,11-50,North America,Organic
+AC0162,Manufacturing,51-200,APAC,Organic
+AC0163,Finance,201-1000,EMEA,Partner
+AC0164,Retail,1000+,APAC,Referral
+AC0165,Education,51-200,EMEA,Paid
+AC0166,Manufacturing,51-200,APAC,Partner
+AC0167,Technology,11-50,EMEA,Partner
+AC0168,Education,51-200,North America,Paid
+AC0169,Finance,51-200,North America,Referral
+AC0170,Retail,11-50,North America,Organic
+AC0171,Technology,201-1000,North America,Partner
+AC0172,Technology,51-200,North America,Partner
+AC0173,Education,201-1000,APAC,Referral
+AC0174,Finance,51-200,APAC,Paid
+AC0175,Education,51-200,APAC,Organic
+AC0176,Manufacturing,1-10,North America,Organic
+AC0177,Manufacturing,51-200,APAC,Partner
+AC0178,Technology,201-1000,EMEA,Organic
+AC0179,Retail,1-10,EMEA,Referral
+AC0180,Healthcare,201-1000,EMEA,Paid
+AC0181,Technology,11-50,APAC,Referral
+AC0182,Retail,51-200,North America,Paid
+AC0183,Retail,1000+,North America,Partner
+AC0184,Finance,201-1000,North America,Paid
+AC0185,Finance,11-50,APAC,Partner
+AC0186,Technology,1-10,North America,Partner
+AC0187,Technology,1-10,APAC,Organic
+AC0188,Manufacturing,1-10,North America,Paid
+AC0189,Healthcare,1-10,North America,Referral
+AC0190,Education,1-10,EMEA,Partner
+AC0191,Retail,51-200,North America,Referral
+AC0192,Manufacturing,1000+,EMEA,Partner
+AC0193,Technology,1000+,EMEA,Partner
+AC0194,Technology,1000+,EMEA,Paid
+AC0195,Healthcare,11-50,APAC,Organic
+AC0196,Retail,1000+,EMEA,Partner
+AC0197,Finance,1-10,EMEA,Paid
+AC0198,Retail,51-200,APAC,Partner
+AC0199,Retail,11-50,APAC,Organic
+AC0200,Manufacturing,51-200,EMEA,Paid
+AC0201,Finance,1-10,APAC,Partner
+AC0202,Manufacturing,11-50,EMEA,Paid
+AC0203,Healthcare,1-10,North America,Paid
+AC0204,Manufacturing,1-10,APAC,Paid
+AC0205,Technology,201-1000,APAC,Partner
+AC0206,Finance,201-1000,EMEA,Paid
+AC0207,Finance,201-1000,APAC,Referral
+AC0208,Retail,51-200,North America,Partner
+AC0209,Manufacturing,1-10,EMEA,Paid
+AC0210,Finance,11-50,APAC,Referral
+AC0211,Finance,51-200,EMEA,Partner
+AC0212,Manufacturing,51-200,APAC,Partner
+AC0213,Education,1-10,EMEA,Paid
+AC0214,Technology,1000+,APAC,Organic
+AC0215,Education,11-50,APAC,Referral
+AC0216,Education,1-10,APAC,Paid
+AC0217,Manufacturing,1-10,EMEA,Paid
+AC0218,Finance,51-200,APAC,Organic
+AC0219,Retail,201-1000,North America,Paid
+AC0220,Healthcare,1000+,North America,Partner
+AC0221,Finance,1000+,EMEA,Paid
+AC0222,Healthcare,11-50,North America,Partner
+AC0223,Education,1000+,North America,Partner
+AC0224,Finance,11-50,APAC,Organic
+AC0225,Technology,11-50,APAC,Paid
+AC0226,Education,1000+,APAC,Organic
+AC0227,Finance,11-50,APAC,Organic
+AC0228,Education,11-50,North America,Partner
+AC0229,Healthcare,201-1000,North America,Organic
+AC0230,Education,51-200,APAC,Organic
+AC0231,Education,11-50,APAC,Paid
+AC0232,Education,11-50,APAC,Paid
+AC0233,Healthcare,11-50,APAC,Referral
+AC0234,Healthcare,1-10,North America,Paid
+AC0235,Retail,1000+,EMEA,Paid
+AC0236,Technology,51-200,APAC,Referral
+AC0237,Finance,11-50,EMEA,Partner
+AC0238,Education,1-10,North America,Organic
+AC0239,Manufacturing,1000+,EMEA,Organic
+AC0240,Healthcare,1000+,EMEA,Partner
+AC0241,Education,11-50,North America,Paid
+AC0242,Retail,1-10,EMEA,Referral
+AC0243,Healthcare,11-50,North America,Partner
+AC0244,Education,201-1000,EMEA,Partner
+AC0245,Healthcare,1-10,North America,Partner
+AC0246,Education,201-1000,EMEA,Partner
+AC0247,Education,1000+,EMEA,Paid
+AC0248,Finance,1000+,APAC,Partner
+AC0249,Retail,51-200,North America,Organic
+AC0250,Education,1-10,North America,Organic
+AC0251,Healthcare,1000+,North America,Paid
+AC0252,Retail,1000+,North America,Referral
+AC0253,Manufacturing,11-50,APAC,Partner
+AC0254,Education,11-50,APAC,Organic
+AC0255,Retail,51-200,EMEA,Organic
+AC0256,Retail,11-50,APAC,Paid
+AC0257,Healthcare,201-1000,EMEA,Paid
+AC0258,Retail,201-1000,EMEA,Paid
+AC0259,Retail,51-200,EMEA,Referral
+AC0260,Retail,51-200,EMEA,Paid
+AC0261,Education,1000+,North America,Referral
+AC0262,Retail,1000+,EMEA,Organic
+AC0263,Finance,1-10,North America,Organic
+AC0264,Education,1-10,North America,Organic
+AC0265,Education,11-50,EMEA,Referral
+AC0266,Healthcare,1000+,North America,Paid
+AC0267,Retail,201-1000,EMEA,Partner
+AC0268,Retail,1-10,North America,Paid
+AC0269,Technology,1-10,APAC,Referral
+AC0270,Finance,11-50,North America,Partner
+AC0271,Manufacturing,1000+,APAC,Organic
+AC0272,Manufacturing,1000+,North America,Referral
+AC0273,Healthcare,201-1000,EMEA,Organic
+AC0274,Technology,51-200,APAC,Organic
+AC0275,Retail,11-50,APAC,Referral
+AC0276,Finance,11-50,EMEA,Paid
+AC0277,Manufacturing,11-50,North America,Referral
+AC0278,Finance,51-200,EMEA,Partner
+AC0279,Finance,1-10,North America,Partner
+AC0280,Technology,11-50,EMEA,Paid
+AC0281,Technology,1000+,APAC,Referral
+AC0282,Finance,201-1000,APAC,Partner
+AC0283,Technology,11-50,APAC,Referral
+AC0284,Manufacturing,11-50,North America,Organic
+AC0285,Healthcare,1-10,APAC,Referral
+AC0286,Healthcare,1000+,EMEA,Partner
+AC0287,Manufacturing,201-1000,North America,Organic
+AC0288,Finance,11-50,North America,Organic
+AC0289,Education,201-1000,EMEA,Organic
+AC0290,Manufacturing,1-10,North America,Partner
+AC0291,Education,51-200,EMEA,Partner
+AC0292,Retail,51-200,EMEA,Partner
+AC0293,Finance,51-200,North America,Referral
+AC0294,Manufacturing,51-200,EMEA,Organic
+AC0295,Healthcare,51-200,APAC,Referral
+AC0296,Finance,1000+,APAC,Organic
+AC0297,Technology,11-50,North America,Paid
+AC0298,Retail,201-1000,APAC,Partner
+AC0299,Retail,11-50,EMEA,Paid
+AC0300,Healthcare,1-10,APAC,Partner

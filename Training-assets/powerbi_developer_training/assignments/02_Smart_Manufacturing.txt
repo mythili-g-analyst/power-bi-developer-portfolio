@@ -1,0 +1,1 @@
+Improve production throughput and quality. Calculate plan attainment and weighted defect rate; compare plant, shift, product and machine; identify downtime contributors and recommend interventions.

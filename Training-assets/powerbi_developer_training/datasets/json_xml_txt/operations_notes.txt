@@ -1,0 +1,3 @@
+Station ST003 reported a connector issue.
+Supplier SUP002 has a high risk score and requires review.
+Plant B recorded an increase in rejected units.

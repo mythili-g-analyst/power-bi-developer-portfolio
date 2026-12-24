@@ -1,0 +1,301 @@
+﻿DowntimeID,MachineID,StartDate,DowntimeHours,Reason,MaintenanceType
+DT0001,MC007,2025-12-07,13.3,Quality hold,Corrective
+DT0002,MC007,2024-06-29,13.4,Quality hold,Preventive
+DT0003,MC003,2024-03-27,15.1,Planned maintenance,Corrective
+DT0004,MC010,2025-05-31,14.3,Quality hold,Corrective
+DT0005,MC008,2024-05-11,11.5,Material shortage,Preventive
+DT0006,MC004,2024-11-07,14.8,Quality hold,Corrective
+DT0007,MC008,2026-09-20,11.0,Changeover,Corrective
+DT0008,MC004,2024-12-31,17.2,Breakdown,Corrective
+DT0009,MC015,2025-07-21,11.8,Changeover,Corrective
+DT0010,MC004,2025-10-19,1.1,Changeover,Corrective
+DT0011,MC001,2025-05-30,9.5,Planned maintenance,Preventive
+DT0012,MC010,2025-09-14,17.1,Planned maintenance,Corrective
+DT0013,MC001,2025-01-19,5.8,Material shortage,Preventive
+DT0014,MC011,2025-02-08,0.8,Breakdown,Corrective
+DT0015,MC004,2026-02-21,1.0,Planned maintenance,Corrective
+DT0016,MC010,2026-01-28,3.0,Quality hold,Preventive
+DT0017,MC009,2026-08-28,0.9,Changeover,Preventive
+DT0018,MC003,2024-10-13,2.2,Breakdown,Preventive
+DT0019,MC001,2025-09-24,8.6,Planned maintenance,Corrective
+DT0020,MC009,2026-09-28,5.2,Material shortage,Preventive
+DT0021,MC011,2025-01-28,0.6,Changeover,Corrective
+DT0022,MC005,2024-04-23,7.2,Quality hold,Corrective
+DT0023,MC007,2024-11-03,0.3,Quality hold,Corrective
+DT0024,MC010,2024-07-05,17.9,Changeover,Corrective
+DT0025,MC001,2024-12-02,13.3,Material shortage,Corrective
+DT0026,MC013,2024-08-12,6.1,Changeover,Preventive
+DT0027,MC007,2025-07-25,5.2,Breakdown,Corrective
+DT0028,MC001,2024-08-25,10.0,Quality hold,Preventive
+DT0029,MC005,2025-08-25,5.9,Planned maintenance,Preventive
+DT0030,MC009,2026-02-28,5.2,Breakdown,Corrective
+DT0031,MC012,2024-04-06,17.7,Planned maintenance,Corrective
+DT0032,MC003,2026-03-31,12.4,Material shortage,Corrective
+DT0033,MC008,2024-05-16,15.2,Changeover,Corrective
+DT0034,MC009,2025-04-13,7.3,Planned maintenance,Corrective
+DT0035,MC001,2025-05-07,17.6,Planned maintenance,Preventive
+DT0036,MC006,2025-02-19,17.4,Material shortage,Preventive
+DT0037,MC009,2026-08-08,10.4,Quality hold,Corrective
+DT0038,MC010,2024-09-20,13.2,Material shortage,Corrective
+DT0039,MC013,2024-09-23,6.3,Planned maintenance,Corrective
+DT0040,MC005,2024-04-23,17.8,Material shortage,Preventive
+DT0041,MC005,2025-10-05,1.6,Material shortage,Preventive
+DT0042,MC013,2024-03-26,15.0,Changeover,Corrective
+DT0043,MC001,2025-07-04,8.4,Planned maintenance,Corrective
+DT0044,MC013,2025-01-13,17.7,Material shortage,Corrective
+DT0045,MC003,2025-06-18,18.0,Material shortage,Preventive
+DT0046,MC004,2024-11-05,0.8,Quality hold,Corrective
+DT0047,MC013,2025-12-26,14.6,Changeover,Preventive
+DT0048,MC006,2024-03-31,4.4,Material shortage,Preventive
+DT0049,MC005,2024-09-25,2.5,Material shortage,Corrective
+DT0050,MC014,2024-06-11,14.0,Changeover,Preventive
+DT0051,MC001,2024-10-21,10.7,Planned maintenance,Preventive
+DT0052,MC012,2024-01-04,3.9,Material shortage,Preventive
+DT0053,MC002,2025-12-28,0.6,Breakdown,Preventive
+DT0054,MC004,2024-11-27,3.2,Breakdown,Corrective
+DT0055,MC011,2026-03-04,9.6,Changeover,Preventive
+DT0056,MC009,2025-09-05,16.6,Breakdown,Corrective
+DT0057,MC009,2024-12-11,9.5,Material shortage,Preventive
+DT0058,MC008,2025-02-28,12.8,Quality hold,Preventive
+DT0059,MC013,2025-08-23,7.1,Breakdown,Corrective
+DT0060,MC004,2025-05-13,7.9,Quality hold,Corrective
+DT0061,MC015,2025-04-06,12.2,Material shortage,Preventive
+DT0062,MC008,2025-04-26,11.5,Breakdown,Preventive
+DT0063,MC013,2024-12-23,0.5,Quality hold,Corrective
+DT0064,MC011,2026-08-07,12.6,Breakdown,Preventive
+DT0065,MC011,2026-09-25,5.7,Material shortage,Preventive
+DT0066,MC010,2026-01-31,10.0,Changeover,Preventive
+DT0067,MC001,2026-09-16,4.6,Changeover,Corrective
+DT0068,MC006,2025-11-08,1.8,Changeover,Corrective
+DT0069,MC005,2025-06-09,6.1,Changeover,Corrective
+DT0070,MC005,2024-03-23,12.4,Breakdown,Corrective
+DT0071,MC015,2025-11-20,10.1,Planned maintenance,Preventive
+DT0072,MC007,2024-03-29,16.5,Breakdown,Corrective
+DT0073,MC004,2026-10-28,10.8,Breakdown,Preventive
+DT0074,MC012,2024-08-20,6.1,Breakdown,Preventive
+DT0075,MC006,2024-04-05,13.6,Material shortage,Preventive
+DT0076,MC005,2024-03-29,17.2,Planned maintenance,Corrective
+DT0077,MC001,2026-09-21,16.1,Quality hold,Corrective
+DT0078,MC008,2024-08-18,1.6,Quality hold,Corrective
+DT0079,MC001,2025-12-26,13.5,Material shortage,Corrective
+DT0080,MC004,2026-10-27,12.9,Planned maintenance,Corrective
+DT0081,MC011,2025-07-12,6.0,Quality hold,Corrective
+DT0082,MC007,2025-06-09,16.8,Material shortage,Corrective
+DT0083,MC012,2025-09-16,15.2,Quality hold,Corrective
+DT0084,MC007,2024-07-25,15.6,Quality hold,Preventive
+DT0085,MC003,2026-11-19,14.5,Material shortage,Preventive
+DT0086,MC001,2025-10-24,4.6,Breakdown,Preventive
+DT0087,MC003,2025-02-28,2.5,Planned maintenance,Preventive
+DT0088,MC004,2024-09-19,11.0,Material shortage,Corrective
+DT0089,MC006,2025-09-10,3.3,Material shortage,Corrective
+DT0090,MC014,2026-05-16,11.5,Material shortage,Preventive
+DT0091,MC003,2024-05-04,16.9,Quality hold,Preventive
+DT0092,MC015,2026-06-28,3.9,Planned maintenance,Preventive
+DT0093,MC009,2025-06-30,12.0,Changeover,Preventive
+DT0094,MC012,2024-10-09,15.6,Planned maintenance,Preventive
+DT0095,MC001,2024-07-30,8.6,Material shortage,Corrective
+DT0096,MC004,2026-07-24,5.5,Breakdown,Preventive
+DT0097,MC006,2024-06-24,3.8,Material shortage,Preventive
+DT0098,MC012,2026-01-13,12.9,Changeover,Corrective
+DT0099,MC011,2024-01-22,4.8,Breakdown,Preventive
+DT0100,MC015,2025-09-25,14.8,Planned maintenance,Corrective
+DT0101,MC003,2026-02-04,9.8,Changeover,Preventive
+DT0102,MC015,2026-08-13,2.4,Breakdown,Corrective
+DT0103,MC015,2026-08-26,8.0,Quality hold,Corrective
+DT0104,MC002,2024-08-14,2.1,Material shortage,Corrective
+DT0105,MC015,2024-02-17,1.2,Breakdown,Preventive
+DT0106,MC007,2025-01-24,2.8,Changeover,Preventive
+DT0107,MC009,2026-04-26,6.8,Planned maintenance,Preventive
+DT0108,MC015,2024-10-18,14.4,Quality hold,Corrective
+DT0109,MC013,2024-01-27,16.5,Changeover,Preventive
+DT0110,MC013,2024-02-12,13.7,Changeover,Corrective
+DT0111,MC007,2024-01-20,2.9,Changeover,Corrective
+DT0112,MC015,2025-08-29,14.9,Quality hold,Corrective
+DT0113,MC009,2026-07-19,15.9,Breakdown,Preventive
+DT0114,MC009,2024-05-06,2.4,Material shortage,Corrective
+DT0115,MC014,2024-11-02,11.2,Breakdown,Corrective
+DT0116,MC011,2024-05-20,5.2,Quality hold,Corrective
+DT0117,MC007,2026-07-23,8.4,Breakdown,Corrective
+DT0118,MC014,2025-12-08,1.6,Quality hold,Preventive
+DT0119,MC003,2025-02-23,16.3,Changeover,Preventive
+DT0120,MC008,2024-05-28,0.8,Material shortage,Preventive
+DT0121,MC001,2025-07-19,7.1,Changeover,Corrective
+DT0122,MC013,2025-03-09,11.7,Breakdown,Corrective
+DT0123,MC013,2026-05-24,8.8,Quality hold,Preventive
+DT0124,MC009,2025-09-11,15.5,Quality hold,Corrective
+DT0125,MC004,2024-12-25,9.5,Material shortage,Corrective
+DT0126,MC013,2024-04-13,6.6,Planned maintenance,Corrective
+DT0127,MC009,2025-07-06,7.0,Quality hold,Corrective
+DT0128,MC013,2025-10-22,9.6,Quality hold,Preventive
+DT0129,MC004,2025-04-18,15.6,Breakdown,Corrective
+DT0130,MC015,2025-03-17,8.2,Material shortage,Corrective
+DT0131,MC009,2024-05-25,0.8,Changeover,Corrective
+DT0132,MC004,2026-05-31,14.1,Breakdown,Corrective
+DT0133,MC015,2025-12-27,3.7,Material shortage,Preventive
+DT0134,MC006,2026-11-03,14.1,Changeover,Corrective
+DT0135,MC006,2026-02-01,5.0,Quality hold,Preventive
+DT0136,MC002,2024-11-25,4.4,Breakdown,Corrective
+DT0137,MC013,2026-01-19,17.8,Changeover,Corrective
+DT0138,MC001,2024-01-11,0.2,Material shortage,Corrective
+DT0139,MC007,2026-04-05,7.3,Changeover,Corrective
+DT0140,MC006,2025-04-29,16.9,Planned maintenance,Preventive
+DT0141,MC006,2025-02-04,15.0,Planned maintenance,Corrective
+DT0142,MC013,2025-01-10,0.3,Changeover,Preventive
+DT0143,MC014,2025-07-03,13.1,Changeover,Preventive
+DT0144,MC015,2025-04-12,2.8,Quality hold,Preventive
+DT0145,MC006,2026-11-10,14.7,Material shortage,Preventive
+DT0146,MC009,2025-06-15,10.4,Planned maintenance,Corrective
+DT0147,MC003,2026-07-17,9.1,Changeover,Corrective
+DT0148,MC004,2024-02-02,10.6,Breakdown,Corrective
+DT0149,MC003,2026-08-14,4.5,Planned maintenance,Corrective
+DT0150,MC015,2025-04-17,5.0,Material shortage,Preventive
+DT0151,MC011,2026-07-10,1.6,Planned maintenance,Corrective
+DT0152,MC006,2026-08-26,11.0,Quality hold,Corrective
+DT0153,MC007,2025-09-17,9.4,Material shortage,Preventive
+DT0154,MC015,2026-04-29,1.9,Quality hold,Corrective
+DT0155,MC011,2025-11-21,11.7,Breakdown,Corrective
+DT0156,MC007,2024-09-17,7.2,Changeover,Preventive
+DT0157,MC011,2024-05-06,2.9,Quality hold,Preventive
+DT0158,MC005,2024-10-24,2.2,Material shortage,Preventive
+DT0159,MC010,2026-11-08,15.8,Breakdown,Preventive
+DT0160,MC009,2026-08-08,17.6,Material shortage,Preventive
+DT0161,MC002,2025-12-30,0.6,Changeover,Preventive
+DT0162,MC002,2024-12-14,2.1,Changeover,Preventive
+DT0163,MC006,2025-03-13,6.8,Material shortage,Preventive
+DT0164,MC002,2026-09-03,17.6,Changeover,Preventive
+DT0165,MC001,2025-03-14,9.3,Quality hold,Corrective
+DT0166,MC003,2026-09-04,7.4,Changeover,Preventive
+DT0167,MC003,2024-09-04,11.8,Material shortage,Corrective
+DT0168,MC009,2024-06-22,15.2,Breakdown,Corrective
+DT0169,MC013,2026-06-03,6.0,Planned maintenance,Preventive
+DT0170,MC001,2024-06-21,0.3,Breakdown,Preventive
+DT0171,MC006,2024-03-31,3.1,Breakdown,Preventive
+DT0172,MC006,2024-08-07,3.0,Quality hold,Corrective
+DT0173,MC008,2024-02-14,15.8,Material shortage,Preventive
+DT0174,MC012,2024-04-28,9.1,Breakdown,Corrective
+DT0175,MC011,2025-06-23,3.5,Planned maintenance,Corrective
+DT0176,MC009,2024-03-01,14.8,Material shortage,Corrective
+DT0177,MC005,2026-04-19,9.2,Breakdown,Corrective
+DT0178,MC012,2026-05-29,5.5,Changeover,Corrective
+DT0179,MC011,2026-03-21,16.1,Planned maintenance,Preventive
+DT0180,MC013,2025-04-04,9.3,Breakdown,Corrective
+DT0181,MC002,2024-12-14,17.6,Breakdown,Preventive
+DT0182,MC005,2026-06-06,13.3,Breakdown,Corrective
+DT0183,MC005,2025-03-24,15.7,Planned maintenance,Corrective
+DT0184,MC008,2025-12-31,11.9,Breakdown,Corrective
+DT0185,MC008,2026-02-06,5.6,Planned maintenance,Preventive
+DT0186,MC007,2024-06-19,14.7,Quality hold,Preventive
+DT0187,MC006,2024-03-07,3.9,Planned maintenance,Preventive
+DT0188,MC005,2024-04-24,15.4,Changeover,Preventive
+DT0189,MC007,2024-10-22,16.4,Planned maintenance,Preventive
+DT0190,MC002,2025-06-26,7.7,Quality hold,Corrective
+DT0191,MC009,2025-05-27,1.9,Material shortage,Preventive
+DT0192,MC009,2026-11-25,9.7,Breakdown,Corrective
+DT0193,MC006,2026-01-08,17.6,Changeover,Corrective
+DT0194,MC011,2024-01-22,16.1,Breakdown,Preventive
+DT0195,MC001,2025-10-18,3.5,Changeover,Corrective
+DT0196,MC005,2024-05-10,0.7,Quality hold,Corrective
+DT0197,MC010,2025-02-22,18.0,Quality hold,Corrective
+DT0198,MC010,2025-05-28,12.2,Planned maintenance,Corrective
+DT0199,MC009,2026-02-26,4.6,Quality hold,Preventive
+DT0200,MC003,2025-04-23,11.8,Breakdown,Preventive
+DT0201,MC009,2025-12-05,5.2,Breakdown,Corrective
+DT0202,MC004,2024-04-16,4.7,Material shortage,Corrective
+DT0203,MC010,2024-03-16,8.3,Breakdown,Preventive
+DT0204,MC013,2025-04-20,6.7,Planned maintenance,Preventive
+DT0205,MC012,2026-09-12,2.4,Breakdown,Preventive
+DT0206,MC003,2025-12-24,5.2,Material shortage,Corrective
+DT0207,MC010,2024-11-27,10.4,Material shortage,Preventive
+DT0208,MC006,2025-12-25,13.9,Planned maintenance,Corrective
+DT0209,MC008,2026-10-07,11.2,Breakdown,Preventive
+DT0210,MC001,2025-07-05,8.2,Changeover,Preventive
+DT0211,MC009,2024-02-23,9.9,Breakdown,Corrective
+DT0212,MC008,2026-06-23,10.2,Changeover,Preventive
+DT0213,MC002,2025-06-24,8.0,Breakdown,Corrective
+DT0214,MC004,2026-03-30,4.1,Quality hold,Corrective
+DT0215,MC002,2026-02-11,8.9,Changeover,Corrective
+DT0216,MC013,2024-11-11,11.4,Quality hold,Preventive
+DT0217,MC006,2025-12-08,7.5,Changeover,Corrective
+DT0218,MC008,2024-02-17,3.2,Quality hold,Corrective
+DT0219,MC009,2025-04-05,0.5,Quality hold,Preventive
+DT0220,MC002,2024-03-05,6.5,Breakdown,Corrective
+DT0221,MC009,2025-10-06,14.7,Planned maintenance,Corrective
+DT0222,MC005,2024-04-18,1.2,Material shortage,Preventive
+DT0223,MC008,2024-02-12,2.8,Breakdown,Preventive
+DT0224,MC004,2025-05-20,3.6,Changeover,Corrective
+DT0225,MC010,2025-03-20,8.6,Quality hold,Corrective
+DT0226,MC005,2024-07-19,4.0,Changeover,Corrective
+DT0227,MC007,2024-09-09,9.4,Planned maintenance,Corrective
+DT0228,MC007,2025-09-08,4.3,Planned maintenance,Preventive
+DT0229,MC010,2026-07-28,10.1,Planned maintenance,Corrective
+DT0230,MC009,2024-06-06,16.6,Breakdown,Corrective
+DT0231,MC006,2025-10-05,4.2,Planned maintenance,Preventive
+DT0232,MC008,2026-03-02,11.5,Planned maintenance,Corrective
+DT0233,MC003,2024-03-18,13.2,Material shortage,Preventive
+DT0234,MC004,2026-02-13,4.6,Breakdown,Corrective
+DT0235,MC011,2025-09-24,15.1,Changeover,Preventive
+DT0236,MC008,2024-09-13,3.6,Planned maintenance,Preventive
+DT0237,MC009,2026-08-19,13.3,Changeover,Preventive
+DT0238,MC005,2025-10-30,9.3,Quality hold,Preventive
+DT0239,MC010,2025-08-30,9.5,Planned maintenance,Corrective
+DT0240,MC004,2024-07-27,4.9,Changeover,Corrective
+DT0241,MC010,2025-01-18,3.9,Planned maintenance,Preventive
+DT0242,MC004,2024-05-16,1.4,Planned maintenance,Corrective
+DT0243,MC015,2026-06-24,14.5,Breakdown,Corrective
+DT0244,MC006,2025-10-21,10.2,Breakdown,Preventive
+DT0245,MC005,2025-02-26,10.6,Quality hold,Preventive
+DT0246,MC013,2025-01-27,13.1,Breakdown,Corrective
+DT0247,MC006,2025-08-14,14.9,Quality hold,Corrective
+DT0248,MC014,2025-10-18,14.9,Breakdown,Preventive
+DT0249,MC010,2025-09-29,3.7,Changeover,Preventive
+DT0250,MC010,2026-07-07,11.8,Breakdown,Corrective
+DT0251,MC004,2026-06-04,17.0,Breakdown,Preventive
+DT0252,MC002,2024-04-18,8.3,Quality hold,Corrective
+DT0253,MC001,2026-01-12,4.4,Breakdown,Preventive
+DT0254,MC005,2024-08-11,17.0,Planned maintenance,Corrective
+DT0255,MC002,2025-10-16,3.1,Quality hold,Preventive
+DT0256,MC003,2025-03-29,11.1,Changeover,Preventive
+DT0257,MC012,2024-12-20,10.6,Material shortage,Preventive
+DT0258,MC013,2024-08-02,0.3,Changeover,Corrective
+DT0259,MC007,2025-03-10,2.8,Quality hold,Corrective
+DT0260,MC013,2025-09-02,0.7,Breakdown,Corrective
+DT0261,MC006,2025-08-17,4.7,Planned maintenance,Corrective
+DT0262,MC001,2025-07-28,9.4,Quality hold,Corrective
+DT0263,MC015,2025-08-26,2.7,Planned maintenance,Corrective
+DT0264,MC008,2025-10-21,2.1,Material shortage,Corrective
+DT0265,MC010,2024-02-01,8.2,Material shortage,Preventive
+DT0266,MC015,2025-04-09,11.4,Breakdown,Corrective
+DT0267,MC007,2025-05-18,5.6,Changeover,Corrective
+DT0268,MC010,2024-11-01,11.1,Quality hold,Preventive
+DT0269,MC008,2024-02-20,8.3,Planned maintenance,Corrective
+DT0270,MC008,2026-02-12,3.1,Planned maintenance,Corrective
+DT0271,MC013,2026-05-09,5.6,Breakdown,Corrective
+DT0272,MC007,2025-08-15,14.5,Quality hold,Preventive
+DT0273,MC015,2026-10-24,4.1,Breakdown,Corrective
+DT0274,MC002,2025-11-18,13.8,Planned maintenance,Preventive
+DT0275,MC014,2024-12-15,17.3,Material shortage,Corrective
+DT0276,MC008,2024-02-17,7.5,Planned maintenance,Preventive
+DT0277,MC004,2026-09-29,3.8,Planned maintenance,Corrective
+DT0278,MC007,2025-01-18,16.8,Quality hold,Preventive
+DT0279,MC003,2025-06-26,12.5,Changeover,Preventive
+DT0280,MC004,2024-11-03,9.5,Material shortage,Corrective
+DT0281,MC001,2025-10-25,17.6,Breakdown,Preventive
+DT0282,MC002,2024-04-06,0.9,Breakdown,Preventive
+DT0283,MC010,2025-06-02,14.7,Breakdown,Corrective
+DT0284,MC004,2025-02-07,12.5,Breakdown,Corrective
+DT0285,MC013,2025-02-28,4.2,Changeover,Preventive
+DT0286,MC008,2024-09-27,7.2,Breakdown,Preventive
+DT0287,MC010,2024-08-21,15.8,Material shortage,Corrective
+DT0288,MC010,2024-03-21,9.1,Planned maintenance,Corrective
+DT0289,MC008,2024-03-22,13.6,Material shortage,Corrective
+DT0290,MC015,2024-12-24,0.4,Material shortage,Preventive
+DT0291,MC001,2025-10-05,17.7,Material shortage,Corrective
+DT0292,MC005,2025-03-22,17.1,Breakdown,Corrective
+DT0293,MC014,2025-01-07,10.3,Planned maintenance,Preventive
+DT0294,MC015,2026-05-29,3.3,Planned maintenance,Preventive
+DT0295,MC002,2025-08-14,12.7,Changeover,Corrective
+DT0296,MC008,2025-06-21,9.4,Planned maintenance,Corrective
+DT0297,MC011,2026-06-22,4.8,Changeover,Corrective
+DT0298,MC004,2024-11-13,10.9,Changeover,Corrective
+DT0299,MC004,2026-05-03,10.7,Breakdown,Corrective
+DT0300,MC002,2025-01-13,2.4,Quality hold,Preventive

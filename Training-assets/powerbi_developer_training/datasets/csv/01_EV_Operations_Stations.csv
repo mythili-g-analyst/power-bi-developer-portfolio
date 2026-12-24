@@ -1,0 +1,13 @@
+﻿StationID,City,StationType,ConnectorType,Capacity_kW,CommissionDate
+ST001,Madurai,Workplace,CHAdeMO,240,2023-07-31
+ST002,Bengaluru,Highway,Type2,120,2024-10-31
+ST003,Hyderabad,Highway,CCS2,60,2024-01-30
+ST004,Hyderabad,Workplace,CCS2,120,2023-04-21
+ST005,Madurai,Public,Type2,240,2025-06-15
+ST006,Bengaluru,Public,Type2,240,2022-08-26
+ST007,Coimbatore,Public,CCS2,60,2022-09-13
+ST008,Chennai,Workplace,CCS2,150,2024-04-01
+ST009,Bengaluru,Highway,CCS2,60,2024-08-20
+ST010,Madurai,Public,CCS2,120,2025-04-04
+ST011,Chennai,Public,CHAdeMO,240,2025-02-18
+ST012,Bengaluru,Highway,Type2,120,2025-01-02
